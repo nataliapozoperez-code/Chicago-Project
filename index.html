@@ -4,47 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Página web sobre Chicago">
+    <meta name="description" content="Página web sobre Chicago, su musical, la película, sus personajes y su música.">
+
     <title>Chicago | Musical y película</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="..\Mi pagina HTMLyCCS\archivos\fover.jpg">
+
+    <link rel="icon" type="image/jpeg" href="files/fover.jpg">
+
+    <!-- Font Awesome: iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="desing.css">
 </head>
 
-</head>
 <body>
-    <header class="site-header" id="inicio">
-        <a class="logo" href="#inicio">CHICAGO<span>★</span></a>
+    <header class="site-header" id="home">
+        <a class="logo" href="#home">CHICAGO<span aria-hidden="true">★</span></a>
 
         <nav class="main-nav" aria-label="Navegación principal">
-            <a href="#historia">Historia</a>
-            <a href="#personajes">Personajes</a>
-            <a href="#versiones">Musical y película</a>
-            <a href="#galeria">Galería</a>
+            <a href="#story">Historia</a>
+            <a href="#characters">Personajes</a>
+            <a href="#versions">Musical y película</a>
+            <a href="#gallery">Galería</a>
+            <a href="#music">Música</a>
         </nav>
     </header>
 
     <main>
+        <!-- Hero section -->
         <section class="hero" aria-labelledby="hero-title">
             <div class="hero-content">
-                <p class="eyebrow">Mi pelicula favorita</p>
+                <p class="eyebrow">Mi película favorita</p>
+
                 <h1 id="hero-title">Bienvenidos a <span>Chicago</span></h1>
+
                 <p>
                     Un mundo de jazz, fama y secretos donde todo el mundo
                     busca su momento para brillar.
                 </p>
-                <a class="button" href="#historia">Descubre la historia</a>
-            <audio controls loop>
-    <source src="..\Mi pagina HTMLyCCS\archivos\Roxies song.m4a" type="audio/mpeg">
-</audio>
+
+                <a class="button" href="#story">
+                    Descubre la historia
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+
+                <audio controls loop preload="metadata">
+                    <source src="files/Roxies song.m4a" type="audio/mp4">
+                    Tu navegador no permite reproducir este audio.
+                </audio>
             </div>
 
             <div class="hero-art">
-                <img src="..\Mi pagina HTMLyCCS\archivos\poster.jpg"
-                     alt="Ilustración de un foco iluminando el escenario">
+                <img src="files/poster.jpg" alt="Póster ilustrado de Chicago">
             </div>
         </section>
 
-        <section class="intro section-wrap" id="historia">
+        <!-- Story section -->
+        <section class="intro section-wrap" id="story">
             <div class="section-heading">
                 <p class="eyebrow">01 / La historia</p>
                 <h2>La fama tiene un precio</h2>
@@ -53,12 +68,14 @@
             <div class="intro-grid">
                 <article class="text-card">
                     <h3>Una ciudad llena de espectáculo</h3>
+
                     <p>
                         Chicago nos lleva al ambiente del jazz de los años veinte.
                         La historia sigue a mujeres envueltas en casos criminales
                         que descubren cómo la prensa puede convertir un juicio
                         en un gran espectáculo.
                     </p>
+
                     <p>
                         Entre canciones, baile y titulares, la obra critica la
                         fama, la corrupción y la facilidad con la que cambia
@@ -67,79 +84,102 @@
                 </article>
 
                 <aside class="quote-card">
-                    <span class="quote-mark">“</span>
+                    <span class="quote-mark" aria-hidden="true">“</span>
+
                     <p>
-                       Aqui la sangre es mucho más interesante que la empatia.
+                        Aquí la sangre es mucho más interesante que la empatía.
                     </p>
+
                     <span class="quote-credit">Velma Kelly</span>
                 </aside>
             </div>
         </section>
 
-        <section class="characters section-wrap" id="personajes">
+        <!-- Characters section -->
+        <section class="characters section-wrap" id="characters">
             <div class="section-heading">
                 <p class="eyebrow">02 / Bajo los focos</p>
                 <h2>Personajes principales</h2>
-                <p>Personalidades distintas que saben cómo buscarse la vida a su modo.</p>
+
+                <p>
+                    Personalidades distintas que saben cómo buscarse
+                    la vida a su modo.
+                </p>
             </div>
 
             <div class="character-grid">
                 <article class="character-card">
-                    <img src="..\Mi pagina HTMLyCCS\archivos\JAZZZ.jpg"
-                         alt="Ilustración inspirada en Roxie Hart">
+                    <img src="files/JAZZZ.jpg" alt="Ilustración inspirada en Roxie Hart">
+
                     <div class="card-copy">
                         <h3>Roxie Hart</h3>
-                        <p>"Artista" por llamar de alguna forma su necesidad de ser notada</p>
+                        <p>
+                            «Artista», por llamar de alguna forma a su
+                            necesidad de ser notada.
+                        </p>
                     </div>
                 </article>
 
                 <article class="character-card">
-                    <img src="..\Mi pagina HTMLyCCS\archivos\Velma.jpg"
-                         alt="Ilustración inspirada en Velma Kelly">
+                    <img src="files/Velma.jpg" alt="Ilustración inspirada en Velma Kelly">
+
                     <div class="card-copy">
                         <h3>Velma Kelly</h3>
-                        <p>Orgullosa y famosa pero obligada a arrastrarse.</p>
+                        <p>
+                            Orgullosa y famosa, pero obligada a arrastrarse.
+                        </p>
                     </div>
                 </article>
 
                 <article class="character-card">
-                    <img src="..\Mi pagina HTMLyCCS\archivos\billy.jpg"
-                         alt="Ilustración inspirada en Billy Flynn">
+                    <img src="files/billy.jpg" alt="Ilustración inspirada en Billy Flynn">
+
                     <div class="card-copy">
                         <h3>Billy Flynn</h3>
-                        <p>Un abogado experto en controlar la imagen pública a cambio de dinero.</p>
+                        <p>
+                            Un abogado experto en controlar la imagen pública
+                            a cambio de dinero.
+                        </p>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section class="comparison section-wrap" id="versiones">
+        <!-- Comparison section -->
+        <section class="comparison section-wrap" id="versions">
             <div class="section-heading">
                 <p class="eyebrow">03 / Dos formas de vivirlo</p>
                 <h2>El musical y la película</h2>
-                <p>Comparten una historia, pero cada formato tiene su propia magia.</p>
+
+                <p>
+                    Comparten una historia, pero cada formato tiene
+                    su propia magia.
+                </p>
             </div>
 
             <div class="table-scroll">
                 <table>
                     <thead>
                         <tr>
-                            <th>Aspecto</th>
-                            <th>Musical</th>
-                            <th>Película</th>
+                            <th scope="col">Aspecto</th>
+                            <th scope="col">Musical</th>
+                            <th scope="col">Película</th>
                         </tr>
                     </thead>
+
                     <tbody>
                         <tr>
                             <th scope="row">Experiencia</th>
                             <td>Actuación en directo y energía del público.</td>
                             <td>Montaje cinematográfico y escenas visuales.</td>
                         </tr>
+
                         <tr>
                             <th scope="row">Música</th>
                             <td>Canciones interpretadas en el escenario.</td>
                             <td>Números musicales adaptados al cine.</td>
                         </tr>
+
                         <tr>
                             <th scope="row">Punto fuerte</th>
                             <td>La cercanía y el espectáculo en vivo.</td>
@@ -151,42 +191,54 @@
 
             <aside class="note-panel">
                 <h3>¿Por dónde empezar?</h3>
+
                 <p>
                     Si te gusta la energía de una actuación en directo,
                     prueba el musical. Si prefieres los detalles visuales
-                    y el montaje, empieza por la película o si eres más curioso podrias buscar los casos originales que rodean a esta obra.
+                    y el montaje, empieza por la película. También puedes
+                    investigar los casos originales que inspiraron esta obra.
                 </p>
-                <section id="origen">
-    <h2>Origen de Chicago</h2>
-
-    <ul>
-        <li>
-            <strong>1926:</strong> La periodista y dramaturga Maurine Dallas
-            Watkins escribió una obra teatral llamada <em>Chicago</em>,
-            basada en dos casos reales de mujeres acusadas de asesinato
-            que fueron juzgadas en esa ciudad.
-        </li>
-
-        <li>
-            <strong>1975:</strong> Bob Fosse y Fred Ebb estrenaron una
-            adaptación musical en Broadway, con música de John Kander,
-            letras de Fred Ebb y libreto de Ebb y Fosse.
-        </li>
-
-        <li>
-            <strong>2002:</strong> Rob Marshall dirigió la adaptación
-            cinematográfica del musical, protagonizada por Renée Zellweger,
-            Catherine Zeta-Jones y Richard Gere.
-        </li>
-    </ul>
-</section>
             </aside>
         </section>
 
-        <section class="gallery-section section-wrap" id="galeria">
+        <!-- Origin section -->
+        <section class="origin section-wrap" id="origin">
             <div class="section-heading">
-                <p class="eyebrow">04 / En imágenes</p>
+                <p class="eyebrow">04 / Sus orígenes</p>
+                <h2>Origen de Chicago</h2>
+            </div>
+
+            <ul class="timeline">
+                <li>
+                    <strong>1926:</strong>
+                    La periodista y dramaturga Maurine Dallas Watkins
+                    escribió una obra teatral llamada <em>Chicago</em>,
+                    basada en dos casos reales de mujeres acusadas de
+                    asesinato que fueron juzgadas en esa ciudad.
+                </li>
+
+                <li>
+                    <strong>1975:</strong>
+                    Bob Fosse y Fred Ebb estrenaron una adaptación musical
+                    en Broadway, con música de John Kander, letras de Fred Ebb
+                    y libreto de Ebb y Fosse.
+                </li>
+
+                <li>
+                    <strong>2002:</strong>
+                    Rob Marshall dirigió la adaptación cinematográfica
+                    del musical, protagonizada por Renée Zellweger,
+                    Catherine Zeta-Jones y Richard Gere.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Gallery section -->
+        <section class="gallery-section section-wrap" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">05 / En imágenes</p>
                 <h2>Una estética inconfundible</h2>
+
                 <p>
                     Rojo, negro, dorado y luces de escenario definen esta
                     galería inspirada en el mundo del espectáculo.
@@ -195,52 +247,63 @@
 
             <div class="gallery-grid">
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\stupid.jpg" alt="Roxy con el periódico">
+                    <img src="files/stupid.jpg" alt="Roxie con un periódico">
                     <figcaption>El escenario</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\musical-poster.jpg" alt="Eslito">
-                    <figcaption>Estilo artistico</figcaption>
+                    <img src="files/musical-poster.jpg" alt="Póster del musical Chicago">
+                    <figcaption>Estilo artístico</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\mama-mordon.webp" alt="Micrófono antiguo dorado">
+                    <img src="files/mama-mordon.webp" alt="Imagen relacionada con Mama Morton">
                     <figcaption>La música</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\the-white-swan.jpg" alt="Cortinas rojas de teatro">
+                    <img src="files/the-white-swan.jpg" alt="Imagen del universo visual de Chicago">
                     <figcaption>La brutalidad</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\musical-roxy.jpg" alt="Luces sobre un escenario">
+                    <img src="files/musical-roxy.jpg" alt="Roxie Hart en el musical">
                     <figcaption>Los focos</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\cicero.jpg" alt="Silueta de bailarina">
+                    <img src="files/cicero.jpg" alt="Imagen relacionada con el baile y el espectáculo">
                     <figcaption>El baile</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\newspaper.jpg" alt="Titular de periódico ilustrado">
+                    <img src="files/newspaper.jpg" alt="Titular de periódico ilustrado">
                     <figcaption>Los titulares</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\roxy-billy.jpg" alt="Estrellas doradas">
+                    <img src="files/roxy-billy.jpg" alt="Roxie Hart junto a Billy Flynn">
                     <figcaption>La fama</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\chicago.jpg" alt="Silueta de ciudad de noche">
+                    <img src="files/chicago.jpg" alt="Vista de la ciudad de Chicago">
                     <figcaption>La ciudad</figcaption>
                 </figure>
+
                 <figure>
-                    <img src="..\Mi pagina HTMLyCCS\archivos\the-gun.jpg" alt="Telón teatral con luces">
+                    <img src="files/the-gun.jpg" alt="Imagen de un arma relacionada con la trama">
                     <figcaption>El espectáculo</figcaption>
                 </figure>
             </div>
         </section>
 
-        <section class="soundtrack section-wrap" id="musica">
+        <!-- Soundtrack section -->
+        <section class="soundtrack section-wrap" id="music">
             <div class="section-heading">
-                <p class="eyebrow">05 / El sonido de Chicago</p>
+                <p class="eyebrow">06 / El sonido de Chicago</p>
                 <h2>Jazz y números memorables</h2>
+
                 <p>
                     La música es una parte esencial de la historia
                     y de su identidad teatral.
@@ -250,6 +313,7 @@
             <div class="soundtrack-layout">
                 <article>
                     <h3>Elementos del estilo</h3>
+
                     <ul class="feature-list">
                         <li>Ritmos inspirados en el jazz.</li>
                         <li>Coreografías precisas y teatrales.</li>
@@ -259,118 +323,128 @@
                 </article>
 
                 <aside class="music-card">
-                    <img src="..\Mi pagina HTMLyCCS\archivos\old-poster.jpg"
-                         alt="Ilustración decorativa de notas musicales">
+                    <img src="files/old-poster.jpg" alt="Ilustración decorativa relacionada con la música">
+
                     <p class="eyebrow">La atmósfera</p>
                     <h3>Todo es un espectáculo</h3>
+
                     <p>
                         La música, el baile y la prensa forman parte
                         del mismo escenario.
                     </p>
-                    
                 </aside>
+            </div>
 
-            </div>
-            <div>
-                
-<section class="song-list" id="songs">
-    <div class="section-heading">
-        <p class="eyebrow">La música del espectáculo</p>
-        <h2>Las canciones de <em>Chicago</em></h2>
-        <p>
-            Once canciones que dan vida a la historia,
-            sus personajes y sus grandes momentos.
-        </p>
-    </div>
+            <!-- Song list -->
+            <section class="song-list" id="songs" aria-labelledby="songs-title">
+                <div class="section-heading">
+                    <p class="eyebrow">La música del espectáculo</p>
+                    <h2 id="songs-title">Las canciones de <em>Chicago</em></h2>
 
-    <ol class="songs">
-        <li>
-            <span class="song-number">01</span>
-            <div class="song-info">
-                <h3>Overture / And All That Jazz</h3>
-                <p>La apertura del espectáculo.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">02</span>
-            <div class="song-info">
-                <h3>Funny Honey</h3>
-                <p>Roxie y su relación con Amos.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">03</span>
-            <div class="song-info">
-                <h3>When You're Good to Mama</h3>
-                <p>Mama Morton habla del poder de los favores.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">04</span>
-            <div class="song-info">
-                <h3>Cell Block Tango</h3>
-                <p>Las reclusas cuentan sus historias.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">05</span>
-            <div class="song-info">
-                <h3>All I Care About</h3>
-                <p>Billy Flynn muestra su particular forma de entender la justicia.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">06</span>
-            <div class="song-info">
-                <h3>We Both Reached for the Gun</h3>
-                <p>Billy controla la imagen pública de Roxie.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">07</span>
-            <div class="song-info">
-                <h3>Roxie</h3>
-                <p>Roxie imagina su futuro como estrella.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">08</span>
-            <div class="song-info">
-                <h3>I Can't Do It Alone</h3>
-                <p>Velma intenta recuperar el protagonismo.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">09</span>
-            <div class="song-info">
-                <h3>My Own Best Friend</h3>
-                <p>Roxie y Velma reflexionan sobre su independencia.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">10</span>
-            <div class="song-info">
-                <h3>Mister Cellophane</h3>
-                <p>Amos expresa que se siente invisible.</p>
-            </div>
-        </li>
-        <li>
-            <span class="song-number">11</span>
-            <div class="song-info">
-                <h3>Razzle Dazzle</h3>
-                <p>El espectáculo y la persuasión toman el protagonismo.</p>
-            </div>
-        </li>
-    </ol>
-</section>
+                    <p>
+                        Once canciones que dan vida a la historia,
+                        sus personajes y sus grandes momentos.
+                    </p>
+                </div>
 
-            </div>
+                <ol class="songs">
+                    <li>
+                        <span class="song-number">01</span>
+                        <div class="song-info">
+                            <h3>Overture / And All That Jazz</h3>
+                            <p>La apertura del espectáculo.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">02</span>
+                        <div class="song-info">
+                            <h3>Funny Honey</h3>
+                            <p>Roxie y su relación con Amos.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">03</span>
+                        <div class="song-info">
+                            <h3>When You're Good to Mama</h3>
+                            <p>Mama Morton habla del poder de los favores.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">04</span>
+                        <div class="song-info">
+                            <h3>Cell Block Tango</h3>
+                            <p>Las reclusas cuentan sus historias.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">05</span>
+                        <div class="song-info">
+                            <h3>All I Care About</h3>
+                            <p>Billy Flynn muestra su particular forma de entender la justicia.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">06</span>
+                        <div class="song-info">
+                            <h3>We Both Reached for the Gun</h3>
+                            <p>Billy controla la imagen pública de Roxie.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">07</span>
+                        <div class="song-info">
+                            <h3>Roxie</h3>
+                            <p>Roxie imagina su futuro como estrella.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">08</span>
+                        <div class="song-info">
+                            <h3>I Can't Do It Alone</h3>
+                            <p>Velma intenta recuperar el protagonismo.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">09</span>
+                        <div class="song-info">
+                            <h3>My Own Best Friend</h3>
+                            <p>Roxie y Velma reflexionan sobre su independencia.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">10</span>
+                        <div class="song-info">
+                            <h3>Mister Cellophane</h3>
+                            <p>Amos expresa que se siente invisible.</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <span class="song-number">11</span>
+                        <div class="song-info">
+                            <h3>Razzle Dazzle</h3>
+                            <p>El espectáculo y la persuasión toman el protagonismo.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
         <div>
-            <a class="logo" href="#inicio">CHICAGO<span>★</span></a>
+            <a class="logo" href="#home">CHICAGO<span aria-hidden="true">★</span></a>
+
             <p>
                 Proyecto educativo de HTML y CSS sobre el musical
                 y la película Chicago.
@@ -378,15 +452,19 @@
         </div>
 
         <nav class="footer-links" aria-label="Enlaces del pie de página">
-            <a href="#historia">Historia</a>
-            <a href="#personajes">Personajes</a>
-            <a href="#galeria">Galería</a>
-            <a href="https://dribbble.com/tags/web"
+            <a href="#story">Historia</a>
+            <a href="#characters">Personajes</a>
+            <a href="#gallery">Galería</a>
+            <a href="#music">Música</a>
+
+            <a href="https://dribbble.com/shots/3633283-Events-Productions-Modern-Full-Website-Design-UI-UX-Dark"
                target="_blank"
-               rel="noopener noreferrer">Inspiración de diseño</a>
+               rel="noopener noreferrer">
+                Inspiración de diseño
+            </a>
         </nav>
 
-        <p class="copyright">© 2026 · Chicago web-Natalia</p>
+        <p class="copyright">© 2026 · Proyecto Chicago</p>
     </footer>
 </body>
 </html>
