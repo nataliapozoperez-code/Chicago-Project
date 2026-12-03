@@ -17,7 +17,7 @@ Los archivos HTML y CSS del proyecto.
 Instalación
 
 1. Descarga o copia los archivos del proyecto en una carpeta de tu ordenador.
-2. Comprueba que los archivos HTML y CSS están en la misma carpeta o en las rutas correspondientes.
+2. Comprueba que los archivos HTML,CSS y Javascrit están en la misma carpeta o en las rutas correspondientes.
 3. Abre la carpeta con Visual Studio Code.
 4. Busca el archivo index.html.
 5. Abre el archivo con tu navegador para visualizar la página web.
@@ -55,6 +55,7 @@ HTML5: estructura y contenido de la página.
 CSS3: diseño, colores, tipografías y distribución de los elementos.
 Visual Studio Code:editor utilizado para desarrollar el proyecto.
 Navegador web: para visualizar y comprobar el funcionamiento de la página.
+Todocode: explicaciones.
 
 Contribuyendo
 
@@ -66,7 +67,7 @@ El proyecto puede mantenerse mediante versiones de sus archivos para registrar l
 
 Autora
 
-Natalia Pozo Pérez** - Desarrollo del proyecto web.
+Natalia Pozo Pérez - Desarrollo del proyecto web.
 
 Licencia
 
@@ -75,4 +76,4 @@ Proyecto realizado con fines educativos. Las imágenes, los textos y otros recur
 Expresiones de gratitud
 
  Al profesor por las indicaciones y los conocimientos impartidos en clase.A los recursos educativos utilizados para aprender HTML y CSS. A las fuentes de información sobre la película y el musical Chicago.
-# Chicago-Project
+
