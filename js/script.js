@@ -423,3 +423,82 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+let characters = [
+    { name: "Personaje 1", votes: 5 },
+    { name: "Personaje 2", votes: 3 },
+    { name: "Personaje 3", votes: 8 },
+    { name: "Personaje 4", votes: 2 },
+];
+
+function listenOnGoldButton() {
+    const goldButton = document.getElementById("gold-button");
+    goldButton.addEventListener("click", changeColorToGold);
+}
+
+function changeColorToGold() {
+    console.log("Se pulsó el botón Dorado");
+
+    const colorBox = document.getElementById("color-box");
+    colorBox.style.backgroundColor = "#b39355";
+}
+
+function listenOnRedButton() {
+    const redButton = document.getElementById("red-button");
+    redButton.addEventListener("click", changeColorToRed);
+}
+
+function changeColorToRed() {
+    console.log("Se pulsó el botón Rojo");
+
+    const colorBox = document.getElementById("color-box");
+    colorBox.style.backgroundColor = "#8f2933";
+}
+
+function listenOnBlackButton() {
+    const blackButton = document.getElementById("black-button");
+    blackButton.addEventListener("click", changeColorToBlack);
+}
+
+function changeColorToBlack() {
+    console.log("Se pulsó el botón Negro");
+
+    const colorBox = document.getElementById("color-box");
+    colorBox.style.backgroundColor = "#292626";
+}
+
+function showCharacters() {
+    const characterContainer = document.getElementById("phrase-list-container");
+
+    let allCharacters = "";
+
+    for (let i = 0; i < characters.length; i++) {
+        allCharacters += `
+            <div class="phrase-list-card">
+                <h3>${characters[i].name}</h3>
+                <p>${characters[i].votes} votos</p>
+                <button onclick="addVote(${i})">Votar</button>
+                <button onclick="removeVote(${i})">Quitar voto</button>
+            </div>
+        `;
+    }
+
+    characterContainer.innerHTML = allCharacters;
+}
+
+function addVote(id) {
+    characters[id].votes++;
+    showCharacters();
+}
+
+function removeVote(id) {
+    if (characters[id].votes === 0) return;
+
+    characters[id].votes--;
+    showCharacters();
+}
+
+listenOnGoldButton();
+listenOnRedButton();
+listenOnBlackButton();
+
+showCharacters();

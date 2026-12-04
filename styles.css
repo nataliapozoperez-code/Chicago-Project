@@ -821,3 +821,45 @@ table tbody tr:last-child td,
         min-width: 500px;
     }
 }
+#character-voting {
+    text-align: center;
+    padding: 30px;
+}
+
+#color-box {
+    width: 150px;
+    height: 150px;
+    background-color: #292626;
+    border-radius: 50%;
+    margin: 25px auto;
+}
+
+.color-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.color-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.phrase-list-card {
+    background: var(--color-panel);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px auto;
+    max-width: 400px;
+}
+
+.phrase-list-card h3 {
+    color: var(--color-gold);
+}
+
+.phrase-list-card p {
+    color: var(--color-text);
+}
